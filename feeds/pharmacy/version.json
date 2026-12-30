@@ -1,13 +1,12 @@
 {
- "version": "1.4.125",
+ "version": "1.4.126",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.125.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.125/Zilks-ERP-Pharmacy-Setup-1.4.125.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.126.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.126/Zilks-ERP-Pharmacy-Setup-1.4.126.exe",
  "mandatory": false,
  "notes": [
-  "طرق الدفع بقت: كاش، بنكك، فوري، اوكاش، كاشي، الزراعي موبايل — الاسم العربي وتحته الإنجليزي في كل شاشة دفع.",
-  "شاشة الشيفت فيها تفصيل كل طريقة دفع بمبلغها، والدرج بيحسب الكاش بس — الباقي مش كاش درج.",
-  "بيانات العرض بقت سودانية بالكامل: أسماء سودانية، أرقام 09…، مدن وأحياء سودانية، وحقول الولاية والمحلية.",
-  "النسخة اللي بتتركب عند العميل بتنزل فاضية — دي بيانات العرض بس."
+  "طرق الدفع: كل طريقة باسم واحد بس حسب اللغة — عربي: كاش/بنكك/فوري/اوكاش/كاشي/الزراعي موبايل، إنجليزي: Cash/Mbok/Fawri/okash/kashi/Agricultural bank.",
+  "الوضع الإنجليزي بقى إنجليزي بالكامل — «عميل نقدي» بقت Cash customer.",
+  "طرق الدفع ظاهرة في تقفيل الشيفت وتقرير اليوم والمصروفات وكشوف العملاء والموردين والطباعة."
  ]
 }
