@@ -1,13 +1,12 @@
 {
- "version": "1.4.135",
+ "version": "1.4.136",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.135.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.135/Zilks-ERP-Pharmacy-Setup-1.4.135.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.136.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.136/Zilks-ERP-Pharmacy-Setup-1.4.136.exe",
  "mandatory": false,
  "notes": [
-  "فورم الصنف بقى بسيط: الاسم، الكمية، سعر الشراء، سعر البيع + الاسم الإنجليزي والربح، والباقي في «تفاصيل إضافية».",
-  "أنواع الأصناف في الصيدلية: دواء، مستلزمات طبية، مستحضرات تجميل، مكملات غذائية، أخرى — ووحدات الصيدلية.",
-  "الكمية الافتتاحية بتدخل المخزون وارد.",
-  "ألوان الرسوم البيانية بتتبع لون الثيم، وفئات النظام بالعربي."
+  "تقرير اليوم فيه «ربح اليوم» (المبيعات − تكلفة الأصناف المبيعة) و«صافي بعد المصروفات» بالمبلغ.",
+  "فورم الصنف البسيط + أنواع ووحدات الصيدلية + الكمية الافتتاحية.",
+  "ألوان الرسوم تتبع الثيم وفئات النظام بالعربي."
  ]
 }
