@@ -1,13 +1,12 @@
 {
- "version": "1.4.127",
+ "version": "1.4.128",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.127.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.127/Zilks-ERP-Pharmacy-Setup-1.4.127.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.128.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.128/Zilks-ERP-Pharmacy-Setup-1.4.128.exe",
  "mandatory": false,
  "notes": [
-  "الوضع الإنجليزي بقى إنجليزي بالكامل: تفاصيل الشيفت، المصروفات، العدادات، والوحدات (items/pieces/invoices/returns).",
-  "طرق الدفع: اسم واحد لكل طريقة حسب اللغة — عربي: كاش/بنكك/فوري/اوكاش/كاشي/الزراعي موبايل، إنجليزي: Cash/Mbok/Fawri/okash/kashi/Agricultural bank.",
-  "تفصيل طرق الدفع في تقفيل الشيفت وتقرير اليوم وتصدير Excel والمصروفات ودفتري العملاء والموردين.",
-  "اسم الكاشير واسم الفرع بيانات بتفضل زي ما المستخدم كتبها في اللغتين."
+  "المرتجعات: الكاشير بيختار طريقة رد الفلوس (الست طرق)، والافتراضي نفس طريقة دفع الأوردر بدل ما كانت كاش دايمًا.",
+  "طرق الدفع موحّدة في كل الشاشات والتقارير والطباعة والتصدير.",
+  "الوضع الإنجليزي إنجليزي بالكامل ما عدا أسماء العملاء والفروع والموظفين (بيانات)."
  ]
 }
