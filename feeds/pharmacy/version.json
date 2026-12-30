@@ -1,12 +1,12 @@
 {
- "version": "1.4.131",
+ "version": "1.4.132",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.131.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.131/Zilks-ERP-Pharmacy-Setup-1.4.131.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.132.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.132/Zilks-ERP-Pharmacy-Setup-1.4.132.exe",
  "mandatory": false,
  "notes": [
-  "لون البرنامج الافتراضي بقى نبيتي الشعار #7D1524: الشريط العلوي والأزرار والتاب النشط وعناوين الجداول والإجماليات.",
-  "اللون بيتغير من الإعدادات زي الأول، وفيه لون «نبيتي MUNIS» في قايمة الألوان.",
-  "شعار MUNIS في الشريط وشاشة الدخول والمطبوعات، و١٢ طريقة دفع."
+  "شاشة الدخول بقت بهوية العميل: شعار MUNIS واسم الشركة بدل اسم زيلكس، وبنفس لون النبيتي.",
+  "لون البرنامج النبيتي #7D1524 في الشريط والأزرار والتاب النشط والجداول.",
+  "١٢ طريقة دفع سودانية، واسم إنجليزي اختياري للأصناف."
  ]
 }
