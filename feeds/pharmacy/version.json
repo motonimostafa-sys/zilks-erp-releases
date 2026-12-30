@@ -1,11 +1,13 @@
 {
- "version": "1.4.123",
+ "version": "1.4.124",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.123.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.123/Zilks-ERP-Pharmacy-Setup-1.4.123.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.124.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.124/Zilks-ERP-Pharmacy-Setup-1.4.124.exe",
  "mandatory": false,
  "notes": [
-  "رمز العملة بقى بيطبع على الفاتورة والإيصال من الإعدادات — الصيدلية بتطبع «ج.س».",
-  "باقي 1.4.122 زي ما هو: الجنيه السوداني، كارت العملة وكود الدولة، طرق الدفع القابلة للتحرير، والرقم الضريبي بليبل محايد."
+  "بيانات العرض بقت سودانية بالكامل: أسماء عملاء وموظفين وموردين سودانيين، أرقام 09…، مدن وأحياء (الخرطوم، أم درمان، الخرطوم بحري، بحري، الجزيرة، بورتسودان…)، شركة «صيدلية الشفاء» في الخرطوم.",
+  "حقول جديدة للعميل: الولاية والمحلية (بتظهر في شاشة العملاء وفي دفتر العملاء).",
+  "مثال التليفون في كل الحقول بقى 09xxxxxxxx بدل 01xxxxxxxxx.",
+  "النسخة اللي بتتركب عند العميل بتنزل فاضية — دي بيانات العرض بس."
  ]
 }
