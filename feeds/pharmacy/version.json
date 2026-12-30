@@ -1,13 +1,13 @@
 {
- "version": "1.4.133",
+ "version": "1.4.134",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.133.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.133/Zilks-ERP-Pharmacy-Setup-1.4.133.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.134.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.134/Zilks-ERP-Pharmacy-Setup-1.4.134.exe",
  "mandatory": false,
  "notes": [
-  "اسم الشركة بقى «صيدلية مؤنس الحديثة» في الديمو وشاشة الدخول والمطبوعات والتقارير.",
-  "الربح بيظهر بالمبلغ (سعر البيع − سعر الشراء) في الصنف وقايمة الأصناف والتقارير — مش نسبة.",
-  "فاتورة الشراء بقت بعملة الإعدادات.",
-  "ترجمات إنجليزي إضافية في الإعدادات والبدائل والفواتير."
+  "فورم الصنف فيه سطر «الربح (سعر البيع − التكلفة)» بيتحدّث وانت بتكتب.",
+  "استيراد إكسل بياخد: الاسم، الكمية، سعر الشراء، سعر البيع، والاسم الإنجليزي (اختياري).",
+  "قايمة الأصناف فيها عمود «ربح» بالمبلغ، وتقرير الأصناف كمان.",
+  "اسم الشركة «صيدلية مؤنس الحديثة» وشعار MUNIS ولون النبيتي."
  ]
 }
