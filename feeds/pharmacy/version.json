@@ -1,11 +1,12 @@
 {
- "version": "1.4.119",
+ "version": "1.4.118",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.119.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.119/Zilks-ERP-Pharmacy-Setup-1.4.119.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.118.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.118/Zilks-ERP-Pharmacy-Setup-1.4.118.exe",
  "mandatory": false,
  "notes": [
-  "ليبلات الورق بالإنجليزي اتظبطت: «العرض صالح حتى» بقت Valid until، «المطلوب» بقت Due، والعملة بقت EGP جوه الإجماليات، وليبلات تقرير اليوم وتقرير الشيفت (كاش في الدرج / آجل معلّق / أوردرات …).",
-  "البيانات زي ما هي: أسماء العملاء والأصناف والعناوين مابتتترجمش ولا بتتغير."
+  "جديد: «لون البرنامج» في الإعدادات — ١٠ ألوان جاهزة + منتقي لون + رجوع للافتراضي. اللون بيتطبق على طول وبيتحفظ على الجهاز، وأي لون فاتح بيتغمّق تلقائي عشان النص يفضل مقروء.",
+  "كاشير الصيدلية: عمود «الأوردرات المعلقة» اتشال (كان بتاع صالة/تيك أوي المطاعم).",
+  "باقي 1.4.117 زي ما هو: إصلاح الطباعة بالإنجليزي، دفتر العملاء ودفتر الموردين والشركات، وبيانات عرض الصيدلية بالإنجليزي."
  ]
 }
