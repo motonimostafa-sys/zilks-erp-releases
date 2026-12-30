@@ -1,13 +1,13 @@
 {
- "version": "1.4.134",
+ "version": "1.4.135",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.134.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.134/Zilks-ERP-Pharmacy-Setup-1.4.134.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.135.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.135/Zilks-ERP-Pharmacy-Setup-1.4.135.exe",
  "mandatory": false,
  "notes": [
-  "فورم الصنف فيه سطر «الربح (سعر البيع − التكلفة)» بيتحدّث وانت بتكتب.",
-  "استيراد إكسل بياخد: الاسم، الكمية، سعر الشراء، سعر البيع، والاسم الإنجليزي (اختياري).",
-  "قايمة الأصناف فيها عمود «ربح» بالمبلغ، وتقرير الأصناف كمان.",
-  "اسم الشركة «صيدلية مؤنس الحديثة» وشعار MUNIS ولون النبيتي."
+  "فورم الصنف بقى بسيط: الاسم، الكمية، سعر الشراء، سعر البيع + الاسم الإنجليزي والربح، والباقي في «تفاصيل إضافية».",
+  "أنواع الأصناف في الصيدلية: دواء، مستلزمات طبية، مستحضرات تجميل، مكملات غذائية، أخرى — ووحدات الصيدلية.",
+  "الكمية الافتتاحية بتدخل المخزون وارد.",
+  "ألوان الرسوم البيانية بتتبع لون الثيم، وفئات النظام بالعربي."
  ]
 }
