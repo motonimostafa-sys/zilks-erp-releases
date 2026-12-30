@@ -1,13 +1,12 @@
 {
- "version": "1.4.130",
+ "version": "1.4.131",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.130.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.130/Zilks-ERP-Pharmacy-Setup-1.4.130.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.131.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.131/Zilks-ERP-Pharmacy-Setup-1.4.131.exe",
  "mandatory": false,
  "notes": [
-  "١٢ طريقة دفع: كاش، بنكك، فوري، اوكاش، كاشي، الزراعي موبايل، ساهل، بنك المشرق، مصرفك، بنك البركة، بنك الادخار، صاح — اسم واحد لكل لغة.",
-  "شعار MUNIS في شريط البرنامج وشاشة الدخول والفواتير والإيصالات المطبوعة والتقارير، وقابل للتغيير من الإعدادات.",
-  "أسماء طرق الدفع بتترجم جوه الورق المطبوع في الوضع الإنجليزي.",
-  "اسم إنجليزي اختياري للصنف + طريقة رد الفلوس في المرتجعات."
+  "لون البرنامج الافتراضي بقى نبيتي الشعار #7D1524: الشريط العلوي والأزرار والتاب النشط وعناوين الجداول والإجماليات.",
+  "اللون بيتغير من الإعدادات زي الأول، وفيه لون «نبيتي MUNIS» في قايمة الألوان.",
+  "شعار MUNIS في الشريط وشاشة الدخول والمطبوعات، و١٢ طريقة دفع."
  ]
 }
