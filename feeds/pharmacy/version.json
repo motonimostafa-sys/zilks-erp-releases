@@ -1,11 +1,12 @@
 {
- "version": "1.4.119",
+ "version": "1.4.120",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.119.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.119/Zilks-ERP-Pharmacy-Setup-1.4.119.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.120.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.120/Zilks-ERP-Pharmacy-Setup-1.4.120.exe",
  "mandatory": false,
  "notes": [
-  "ليبلات الورق بالإنجليزي اتظبطت: «العرض صالح حتى» بقت Valid until، «المطلوب» بقت Due، والعملة بقت EGP جوه الإجماليات، وليبلات تقرير اليوم وتقرير الشيفت (كاش في الدرج / آجل معلّق / أوردرات …).",
-  "البيانات زي ما هي: أسماء العملاء والأصناف والعناوين مابتتترجمش ولا بتتغير."
+  "جديد: إرسال فاتورة البيع على واتساب العميل — زرار «إرسال واتساب» في نافذة الفاتورة (الأرشيف/الفواتير) وفي شريط صغير بعد الدفع. بيحفظ الإيصال PDF ويفتح واتساب على رقم العميل اللي في الفاتورة عشان ترفق الملف وتبعته في خطوة واحدة. البرنامج مابيدّعيش إنه بعت: الملف بيتحفظ على الجهاز وأنت اللي بتبعته.",
+  "ليبلات الورق بالإنجليزي (Valid until / Due / EGP) وتقرير اليوم وتقرير الشيفت.",
+  "مسارات الطباعة زي ما هي، ومفيش أي خطوة إضافية على الكاشير."
  ]
 }
