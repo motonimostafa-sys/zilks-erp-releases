@@ -1,16 +1,16 @@
 {
- "version": "1.4.114",
+ "version": "1.4.115",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.114.exe",
- "size_bytes": 116847826,
- "sha256": "e92e4b9adb9b51b3c2a0812b50aa045ceb3e0db7fd2717fc75861b165dc8d7e4",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.115.exe",
+ "size_bytes": 116868869,
+ "sha256": "de14d46286cd1d3138e6f2f1a65d405d667150a0056ae78d7fa4d916a1204d23",
  "mandatory": false,
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.114/Zilks-ERP-Pharmacy-Setup-1.4.114.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.115/Zilks-ERP-Pharmacy-Setup-1.4.115.exe",
  "notes": [
-  "لوجو الشركة: رفع صورة من الإعدادات بمعاينة وحفظ وحذف",
-  "اللوجو بيطبع على الإيصال ٨٠ مم وعلى الفاتورة والـPDF فوق اسم الشركة",
-  "من غير لوجو مفيش أي حاجة بتتطبع والتخطيط زي ما هو",
-  "عروض الأسعار لعدة عملاء + فلتر العملاء في الحملات",
-  "استيراد الأدوية بأعمدة الاسم العلمي والمادة الفعالة والشركة المصنعة"
+  "فحص التحديثات كل ١٠ دقايق والشارة بتظهر فورًا من غير إعادة تشغيل",
+  "شاشة العملاء: فلتر «عندهم رقم»",
+  "لوجو الشركة على الإيصال والفاتورة والـPDF",
+  "عروض الأسعار لعدة عملاء + فلاتر العملاء في الحملات",
+  "أعمدة الاسم العلمي والمادة الفعالة والشركة المصنعة في استيراد إكسل"
  ]
 }
