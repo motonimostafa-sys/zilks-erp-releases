@@ -1,8 +1,8 @@
 {
- "version": "1.4.124",
+ "version": "1.4.125",
  "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.124.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.124/Zilks-ERP-Pharmacy-Setup-1.4.124.exe",
+ "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.125.exe",
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.125/Zilks-ERP-Pharmacy-Setup-1.4.125.exe",
  "mandatory": false,
  "notes": [
   "بيانات العرض بقت سودانية بالكامل: أسماء عملاء وموظفين وموردين سودانيين، أرقام 09…، مدن وأحياء (الخرطوم، أم درمان، الخرطوم بحري، بحري، الجزيرة، بورتسودان…)، شركة «صيدلية الشفاء» في الخرطوم.",
