@@ -1,12 +1,1 @@
-{
- "version": "1.4.137",
- "release_date": "2026-12-30",
- "file_name": "Zilks-ERP-Pharmacy-Setup-1.4.137.exe",
- "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.137/Zilks-ERP-Pharmacy-Setup-1.4.137.exe",
- "mandatory": false,
- "notes": [
-  "ربح الشيفت وصافي الشيفت بعد المصروفات في شاشة الشيفت.",
-  "تقرير اليوم: ربح اليوم وصافي بعد المصروفات في الكروت والطباعة وتصدير Excel.",
-  "فورم الصنف البسيط، أنواع ووحدات الصيدلية، الكمية الافتتاحية، ألوان الثيم."
- ]
-}
+{"version": "1.4.138", "url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.138/Zilks-ERP-Pharmacy-Setup-1.4.138.exe", "md5": "cf8346f8e41ff4bcc15daa4b4a2b81f6", "sha256": "954e2b85154307d9cbb5c1b7d35b13fa211921c6e458e6d52881e555835b5c27", "notes": "Zilks ERP — Pharmacy 1.4.138"}
