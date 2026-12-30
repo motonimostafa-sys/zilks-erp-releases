@@ -1,0 +1,14 @@
+{
+ "version": "1.4.106",
+ "release_date": "2026-12-30",
+ "file_name": "Zilks-ERP-Restaurant-Setup-1.4.106.exe",
+ "size_bytes": 116813510,
+ "sha256": "d11ae9a37691afc87c9da1a64b5c35144d172133f9b9fe1358f5739a177491b2",
+ "mandatory": false,
+ "download_url": "https://github.com/motonimostafa-sys/zilks-erp-releases/releases/download/v1.4.106/Zilks-ERP-Restaurant-Setup-1.4.106.exe",
+ "notes": [
+  "تقسيم الدفع بالكتابة في خانة المبلغ",
+  "رقم الإصدار بقى بيتحط من سكربت البناء",
+  "تقرير اليوم في الكاشير"
+ ]
+}
